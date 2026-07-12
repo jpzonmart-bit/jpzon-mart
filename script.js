@@ -7,3 +7,9 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 });
+let cart=0;
+
+function addCart(){
+cart++;
+document.getElementById("cart").innerHTML="Cart: "+cart;
+}
