@@ -1,6 +1,4 @@
-# jpzon-mart
-
-# JPZON MART
+# JPZON-MART
 
 🛒 Welcome to JPZON MART
 
